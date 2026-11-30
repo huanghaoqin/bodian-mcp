@@ -1,0 +1,19 @@
+# 依赖
+node_modules/
+
+# 密钥与登录态（切勿提交）
+.api-key
+.env
+.env.*
+*.pem
+session.json
+device.json
+login-qr.png
+bodian_qr.png
+
+# Python / 日志 / 缓存
+__pycache__/
+*.py[cod]
+*.log
+*.tmp
+.DS_Store
